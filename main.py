@@ -1,19 +1,22 @@
 
-foods = []
-prices = []
-quantity = []
-total = 0
-x = 0
 
-while True:
-    foods.append(input("Food name(q to quit): "))
-    if foods[-1].lower() == "q":
-        print("Your shoping cart: ")
-        for i in range(len(foods)-1):
-            print(f"{quantity[i]} of {foods[i]}(/s)")
-        print(f"Your total is: {total}")
-        break
-    prices.append(float(input("Food price: ")))
-    quantity.append(int(input("Quantity: ")))
-    total = round(total + (prices[-1] * quantity[-1]), 2)
+questions = ["Pytanie 1", "Pytanie 2"]
+
+options = ["Odpowiedz 1", "Odpowiedz 2", "Odpowiedz 3", "Odpowiedz 4"], ["Odpowiedz 1", "Odpowiedz 2", "Odpowiedz 3", "Odpowiedz 4"]
+
+answers = ["1", "2"]
+
+guesses = []
+num = 0
+
+for question in questions:
+    print("-------------------")
+    print(question)
+    print(options[num])
+    guesses.append(input("Podaj odpowiedz: "))
+    if guesses[num] == answers[num]:
+        print("Odpowiedz prawidłowa")
+    else:
+        print("odpowiedz nieprawidlowa")
+    num += 1
 
